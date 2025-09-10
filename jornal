@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornal Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Jornal Online</h1>
+    <p>As últimas notícias e vídeos em um só lugar</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Política</a>
+    <a href="#">Esportes</a>
+    <a href="#">Entretenimento</a>
+  </nav>
+
+  <div class="container">
+    <section>
+      <article>
+        <h2>Notícia</h2>
+        <p>Ministro Luiz Fux vota contra acusação de organização criminosa em julgamento de tentativa de golpe.</p>
+      </article>
+
+      <article>
+        <h2>Notícia com vídeo</h2>
+        <p>Veja o vídeo abaixo relacionado à notícia:</p>
+        <!-- Vídeo do YouTube -->
+        <iframe 
+          src="https://www.bing.com/videos/riverview/relatedvideo?&q=noticias+do+jonal&&mid=043E26974157376BDD19043E26974157376BDD19&&FORM=VRDGAR" 
+          title="Vídeo do YouTube" 
+          frameborder="0" 
+          allowfullscreen>
+        </iframe>
+      </article>
+    </section>
+
+    <aside>
+      <h2>Destaques</h2>
+      <ul>
+        <li><a href="#">Notícia Rápida 1</a></li>
+        <li><a href="#">Notícia Rápida 2</a></li>
+        <li><a href="#">Notícia Rápida 3</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Jornal Online - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+  }
+  
+  header {
+    background: #222;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  nav {
+    background: #444;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  article {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2 {
+    color: #333;
+  }
+  
+  iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;
+  }
+  
+  aside {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  aside ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  aside li {
+    margin-bottom: 10px;
+  }
+  
+  aside a {
+    text-decoration: none;
+    color: #444;
+  }
+  
+  footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+  }
